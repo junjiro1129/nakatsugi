@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VP7BQEZXYK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VP7BQEZXYK');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>保守・運用の月額契約、何を決めておけばいい？請求・支払い・解約のルールと、フリーランス法の「30日前予告」｜ナカツギ</title>
+<meta name="description" content="Web保守やSNS運用など月額で続くお仕事で、最初に決めておく5つのこと（月額の範囲、請求日と支払期日、未払い時の停止、解約と日割り、条件変更）と、6か月以上の取引で発注者に課されるフリーランス法の「30日前予告」を整理します。">
+<link rel="canonical" href="https://nakatsugi.co.jp/blog/monthly-contract.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="保守・運用の月額契約、何を決めておけばいい？請求・支払い・解約のルールと、フリーランス法の「30日前予告」｜ナカツギ">
+<meta property="og:description" content="Web保守やSNS運用など月額で続くお仕事で、最初に決めておく5つのこと（月額の範囲、請求日と支払期日、未払い時の停止、解約と日割り、条件変更）と、6か月以上の取引で発注者に課されるフリーランス法の「30日前予告」を整理します。">
+<meta property="og:url" content="https://nakatsugi.co.jp/blog/monthly-contract.html">
+<style>
+  :root{
+    --ink:#16263F;--ink-soft:#3A4A63;--muted:#5C6675;
+    --green:#137A57;--green-deep:#0C5A40;
+    --paper:#F4F3ED;--surface:#FFFFFF;
+    --line:rgba(22,38,63,.12);--line-soft:rgba(22,38,63,.07);
+    --sans:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);
+    line-height:1.95;-webkit-font-smoothing:antialiased;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  :focus-visible{outline:2.5px solid var(--green);outline-offset:3px;border-radius:4px}
+
+  .nav{position:sticky;top:0;z-index:50;background:rgba(244,243,237,.86);
+    backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line-soft)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;
+    max-width:1080px;margin:0 auto;padding:0 24px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:.02em}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-size:14.5px;color:var(--ink-soft);font-weight:500}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;
+    padding:9px 20px;border-radius:999px;background:var(--ink);color:#fff;border:none;cursor:pointer}
+  .btn:hover{background:#0E1B30}
+  .nav-links a.btn{color:#fff}
+  .nav-links a.btn:hover{color:#fff}
+  @media(max-width:720px){.nav-links a:not(.btn){display:none}}
+
+  .head{padding:60px 0 22px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;color:var(--green-deep);font-weight:600;margin:0 0 14px}
+  h1{font-size:clamp(25px,4.2vw,35px);font-weight:700;margin:0 0 16px;letter-spacing:.01em;line-height:1.5}
+  .meta{color:var(--muted);margin:0;font-size:14px}
+
+  .body{padding:8px 0 70px}
+  .lead{background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:24px 26px;margin-bottom:38px;font-size:15.5px;color:var(--ink-soft)}
+  h2{font-size:21px;font-weight:700;margin:46px 0 16px;padding-bottom:10px;
+    border-bottom:2px solid var(--green);line-height:1.5}
+  h3{font-size:17px;font-weight:700;margin:30px 0 10px;color:var(--ink)}
+  p{margin:0 0 16px;font-size:15.5px;color:var(--ink-soft)}
+  strong{color:var(--ink);font-weight:700}
+  ul,ol{margin:0 0 18px;padding-left:1.4em;font-size:15.5px;color:var(--ink-soft)}
+  li{margin-bottom:7px}
+
+  .note{background:var(--surface);border-left:3px solid var(--green);
+    padding:18px 22px;margin:22px 0;border-radius:0 10px 10px 0;font-size:15px;color:var(--ink-soft)}
+  .note b{color:var(--green-deep)}
+
+  .checklist{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:22px 26px;margin:24px 0}
+  .checklist h4{margin:0 0 12px;font-size:15px;font-weight:700;color:var(--green-deep)}
+  .checklist ul{margin:0;padding-left:1.3em;font-size:15px}
+
+  .tbl{width:100%;border-collapse:collapse;margin:22px 0;background:var(--surface);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+  .tbl th,.tbl td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line-soft)}
+  .tbl th{background:var(--paper);font-weight:700;font-size:14px;color:var(--ink)}
+  .tbl tr:last-child td{border-bottom:none}
+  .tbl td{color:var(--ink-soft)}
+  .tbl td.num,.tbl th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tbl td.num,.tbl th.num{white-space:nowrap}
+
+  .src{font-size:13.5px;color:var(--muted);margin-top:6px}
+
+  .inline-link{color:var(--green-deep);font-weight:600;border-bottom:1px solid rgba(19,122,87,.35)}
+  .inline-link:hover{border-bottom-color:var(--green-deep)}
+
+  .cta{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:30px 30px;margin:52px 0 0;text-align:center}
+  .cta h3{margin:0 0 12px;font-size:19px}
+  .cta p{font-size:15px;margin-bottom:20px}
+  .cta .cta-sub{display:block;margin-top:14px;font-size:14px;color:var(--green-deep);font-weight:600}
+
+  .related{margin:40px 0 0;padding:22px 26px;background:var(--surface);
+    border:1px solid var(--line);border-radius:14px}
+  .related h4{margin:0 0 10px;font-size:14px;color:var(--green-deep);font-weight:700}
+  .related a{font-size:15.5px;font-weight:600;display:block;margin-bottom:8px}
+  .related a:last-child{margin-bottom:0}
+  .related a:hover{color:var(--green-deep)}
+
+  .foot{background:var(--paper);border-top:1px solid var(--line);padding:40px 0 38px;
+    font-size:13.5px;color:var(--muted)}
+  .foot-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start;
+    max-width:1080px;margin:0 auto;padding:0 24px}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--ink)}
+  .foot .op{font-weight:700;color:var(--ink);font-size:15px}
+  .foot .cp{max-width:1080px;margin:24px auto 0;padding:0 24px;font-size:12.5px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../index.html" aria-label="ナカツギ ホーム">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <circle cx="5" cy="13" r="3.4" fill="#16263F"/>
+        <circle cx="21" cy="13" r="3.4" fill="#16263F"/>
+        <path d="M5 13 Q13 1 21 13" fill="none" stroke="#137A57" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      ナカツギ
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html#how">仕組み</a>
+      <a href="../index.html#features">特徴</a>
+      <a href="../index.html#price">料金</a>
+      <a class="btn" href="../index.html#contact">使ってみる</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="head">
+    <div class="wrap">
+      <p class="eyebrow">実務ガイド</p>
+      <h1>保守・運用の月額契約、何を決めておけばいい？<br>請求・支払い・解約のルールと、フリーランス法の「30日前予告」</h1>
+      <p class="meta">2026年12月10日　｜　ナカツギ運営事務局</p>
+    </div>
+  </section>
+
+  <section class="body">
+    <div class="wrap">
+
+      <div class="lead">
+        Webサイトの保守、SNSの運用、定期的な記事制作。毎月同じ金額で続くお仕事は、収入が安定する一方で、<strong>最初に決めなかったことが、あとから揉めごとになりやすい</strong>取引でもあります。「今月は作業が少なかったから安くして」「来月で終わりにしたい」「先月分がまだ振り込まれていない」。こうした場面で困らないよう、月額契約で決めておくことを5つに整理しました。あわせて、6か月以上続く取引で発注者に課される、フリーランス法の<strong>「30日前予告」</strong>のルールも説明します。
+      </div>
+
+      <h2>月額契約で決めておく5つのこと</h2>
+
+      <div class="tbl-scroll">
+      <table class="tbl">
+        <tr>
+          <th style="width:36%">決めること</th>
+          <th>決めておかないと起きること</th>
+        </tr>
+        <tr>
+          <td><strong>1. 月額に含む範囲</strong></td>
+          <td>「これも月額の中でしょう」と作業が増え続ける</td>
+        </tr>
+        <tr>
+          <td><strong>2. 請求日と支払期日</strong></td>
+          <td>支払いが遅れても、いつ催促していいか分からない</td>
+        </tr>
+        <tr>
+          <td><strong>3. 未払いのときの扱い</strong></td>
+          <td>払われないまま働き続け、未払いが何か月分も積み上がる</td>
+        </tr>
+        <tr>
+          <td><strong>4. 解約のルール</strong></td>
+          <td>「今月で終わり」と急に言われる。途中解約の返金で揉める</td>
+        </tr>
+        <tr>
+          <td><strong>5. 金額・内容の変え方</strong></td>
+          <td>いつから新しい金額になるのか、双方の認識がずれる</td>
+        </tr>
+      </table>
+      </div>
+
+      <h2>1. 月額に含む範囲を決める</h2>
+
+      <p>月額契約でいちばん多いトラブルは、<strong>作業量が少しずつ増えていく</strong>ことです。月額に含む作業を、回数や時間ではっきり書いておきましょう。</p>
+
+      <ul>
+        <li><strong>含む作業</strong>：例「サイトの更新作業 月2回まで」「月次レポート1本」</li>
+        <li><strong>超えた分</strong>：例「3回目以降は1回◯円で別途お見積り」</li>
+        <li><strong>使わなかった分</strong>：例「翌月への繰り越しはなし」</li>
+        <li><strong>含まない作業</strong>：例「新しいページの制作、デザインの変更は別契約」</li>
+      </ul>
+
+      <p>範囲がはっきりしていれば、追加の依頼が来たときも「それは月額の外なので、お見積りしますね」と、角を立てずに言えます。</p>
+
+      <h2>2. 請求日と支払期日を決める</h2>
+
+      <p>月額契約の支払い方は、大きく2つです。</p>
+
+      <div class="tbl-scroll">
+      <table class="tbl">
+        <tr>
+          <th style="width:22%">方式</th>
+          <th>流れ</th>
+          <th style="width:30%">受注者にとって</th>
+        </tr>
+        <tr>
+          <td><strong>前払い</strong></td>
+          <td>月の初めにその月分を請求し、月の早い時期に払ってもらう</td>
+          <td>払われていない月に働かずに済む</td>
+        </tr>
+        <tr>
+          <td><strong>後払い</strong></td>
+          <td>月末で締めて、翌月末などに払ってもらう</td>
+          <td>1〜2か月分の作業が、常に未回収の状態になる</td>
+        </tr>
+      </table>
+      </div>
+
+      <p>後払いの場合、発注者には支払期日のルールがあります。フリーランス法では、報酬の支払期日は<strong>給付を受け取った日から60日以内</strong>です。継続して役務を提供する場合、起算日は<strong>一連の役務が終わった日</strong>とされています。よくある「月末締め・翌月末払い」は、31日の月があると60日を超えることがありますが、公正取引委員会のQ&amp;Aでは「受け取った日から2か月以内」として扱い、問題にしないとしています。</p>
+
+      <p>どちらの方式でも、<strong>日割りの有無</strong>を決めておきましょう。月の途中から始めた月、途中で終わった月を、1か月分とするのか日割りにするのか。ここが空白だと、最初と最後の月に必ず揉めます。</p>
+
+      <h2>3. 未払いのときの扱いを決める</h2>
+
+      <p>月額契約の怖さは、未払いに気づいても<strong>「来月まとめて払ってくれるだろう」と働き続けてしまう</strong>ことです。気づいたときには、何か月分も積み上がっています。契約の段階で、次の2つを決めておきましょう。</p>
+
+      <ul>
+        <li><strong>停止</strong>：支払期日から◯日たっても払われない場合、作業を止める（その間の作業義務はない）</li>
+        <li><strong>終了</strong>：さらに◯日たっても払われない場合、契約を終える</li>
+      </ul>
+
+      <p>「止める」ことを最初に決めておけば、実際に止めるときも、相手を責めるのではなく<strong>「決めたとおりに進めます」</strong>と伝えるだけで済みます。</p>
+
+      <h2>4. 解約のルールと、フリーランス法の「30日前予告」</h2>
+
+      <h3>6か月以上続く取引は、発注者に予告の義務がある</h3>
+
+      <p>フリーランス法では、従業員を使う発注者が、フリーランスとの<strong>6か月以上の業務委託</strong>を途中で解除するときや、契約期間が終わっても更新しないときは、原則として<strong>30日前までに予告</strong>しなければなりません。</p>
+
+      <ul>
+        <li><strong>6か月の数え方</strong>：すでに6か月たっている必要はなく、<strong>6か月以上続く見込みがあれば対象</strong>です。1か月ごとの更新を繰り返している場合も、最初から最後までを通算します</li>
+        <li><strong>更新しないことも対象</strong>：期間満了のあと、次の契約を結ばないことも「解除」に含まれます</li>
+        <li><strong>30日の数え方</strong>：予告した日から解除日の前日まで、30日間あることが必要です。たとえば8月31日に終えるなら、8月1日までに予告します</li>
+        <li><strong>予告の方法</strong>：書面、ファクシミリ、電子メールなど、記録に残る方法で行います</li>
+        <li><strong>理由の開示</strong>：予告を受けたフリーランスが解除の理由を求めたら、発注者は遅滞なく開示しなければなりません</li>
+      </ul>
+
+      <div class="note">
+        <b>予告が要らない場合もあります</b>　災害などで予告が難しい場合、フリーランスの側に責任がある理由ですぐに解除する必要がある場合、契約期間が30日以下の場合などは、例外として予告なしの解除が認められています。
+      </div>
+
+      <h3>受注者側からやめるときも、決めておく</h3>
+
+      <p>この予告の義務は、<strong>発注者の側</strong>に課されるものです。受注者からやめるときのルールは、法律では決まっていません。お互いの予定が立つように、<strong>双方とも30日前</strong>のように、同じルールにしておくのが分かりやすいでしょう。</p>
+
+      <h3>途中で終わった月の扱い</h3>
+
+      <p>前払いの月額契約では、「月の途中で終わった場合、その月の代金を返すのか」も決めておきます。「解約は月末で効力を生じ、支払い済みの月は返金しない」と決めておけば、日割りの計算も返金の手続きも要りません。</p>
+
+      <h2>5. 金額・内容を変えるときのルールを決める</h2>
+
+      <p>作業範囲が増えた、相場が変わった。長く続く契約ほど、条件を見直す場面が出てきます。変えるときは、次の点をはっきりさせておきましょう。</p>
+
+      <ul>
+        <li><strong>いつから変わるか</strong>：例「双方が合意した月の末日で切り替え、翌月1日から新しい金額」</li>
+        <li><strong>どう合意するか</strong>：口頭ではなく、メールや書面など、記録に残る形で</li>
+      </ul>
+
+      <div class="note">
+        <b>注意</b>　すでに決まった月の報酬を、あとから一方的に下げることは、フリーランス法で禁止されている<strong>「報酬の減額」</strong>にあたるおそれがあります（1か月以上の業務委託が対象）。条件の変更は、これから先の月について、双方の合意で行うのが原則です。
+      </div>
+
+      <h2>月額契約を始める前のチェックリスト</h2>
+
+      <div class="checklist">
+        <h4>契約の前に決めておくこと</h4>
+        <ul>
+          <li><strong>範囲</strong>：月額に含む作業と回数、超えた分の扱い、繰り越しの有無を書いたか</li>
+          <li><strong>支払い</strong>：前払いか後払いか、請求日と支払期日を決めたか</li>
+          <li><strong>日割り</strong>：月の途中で始まった月・終わった月の扱いを決めたか</li>
+          <li><strong>未払い</strong>：何日で作業を止め、何日で契約を終えるかを決めたか</li>
+          <li><strong>解約</strong>：何日前の予告で、いつ効力を生じるか（6か月以上なら発注者は30日前予告が必要）</li>
+          <li><strong>返金</strong>：支払い済みの月の途中で終わった場合の扱いを決めたか</li>
+          <li><strong>変更</strong>：金額・内容をいつから、どう合意して変えるかを決めたか</li>
+        </ul>
+      </div>
+
+      <p>月額契約を前払いにしてもらうお願いの仕方は、<a class="inline-link" href="client-payment-proposal.html">発注者に「この方法で払ってください」と頼むには</a>で、前払いの請求書の書き方は、<a class="inline-link" href="prepayment-invoice.html">前払いの請求書は、どう書けばいい？</a>で詳しく扱っています。</p>
+
+      <p class="src">出典：厚生労働省「フリーランス・事業者間取引適正化等法のあらまし（就業環境の整備関係）」、厚生労働省「フリーランス・事業者間取引適正化等法に基づく就業環境整備のポイント」、公正取引委員会「フリーランス・事業者間取引適正化等法に関するQ&amp;A」、公正取引委員会「フリーランス・事業者間取引適正化等法の概要」。制度の内容は変更される可能性があります。本記事は一般的な情報提供を目的としたもので、個別の取引についての法的な助言ではありません。具体的な契約内容は、弁護士などの専門家にご確認ください。</p>
+
+      <div class="cta">
+        <h3>月額のお仕事も、ナカツギの継続契約で</h3>
+        <p>ナカツギの継続契約では、毎月1日にその月分の請書が自動で発行され、お客さまは毎月同じページから、登録なしでお支払いいただけます。完了の申告も月末に自動で行われ、確認期間のあと、利用料を引いた額が届きます。未払いが14日続くと停止、60日で終了。解約は双方とも30日前予告で月末に終了し、条件の変更は双方の合意で当月末に切り替えられます。お客さまの手数料はかからず、利用料は取引額の8.6%（税抜）で、受注者が負担します。<br>※ご利用には、依頼主が事業者であること、出品者が適格請求書発行事業者であることが必要です（招待制・審査制）。</p>
+        <a class="btn" href="../index.html">ナカツギについて見る</a>
+        <a class="cta-sub" href="../index.html#price">料金を確認する →</a>
+      </div>
+
+      <div class="related">
+        <h4>あわせて読みたい</h4>
+        <a href="prepayment-invoice.html">前払いの請求書は、どう書けばいい？着手金・全額前払いの書き方と、インボイスの扱い →</a>
+        <a href="client-payment-proposal.html">発注者に「この方法で払ってください」と頼むには。支払い方法の提案の仕方と、そのまま使える文例 →</a>
+        <a href="kenshu-deadline.html">納品したのに検収が終わらない。返事が来ない、修正が止まらないときの決め方 →</a>
+        <a href="first-client-prepayment.html">初めての法人案件で、前払いをお願いしてもいいのか。切り出し方と、未払いを防ぐ取引条件の決め方 →</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <div class="op">ナカツギ運営事務局</div>
+      <div style="margin-top:6px">運営：株式会社ナカホームズ</div>
+    </div>
+    <nav class="foot-links" aria-label="フッター">
+      <a href="../tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="../kiyaku.html">利用規約</a>
+      <a href="../privacy.html">プライバシーポリシー</a>
+      <a href="../index.html#contact">お問い合わせ</a>
+    </nav>
+  </div>
+  <div class="cp">© 2026 株式会社ナカホームズ</div>
+</footer>
+
+</body>
+</html>
